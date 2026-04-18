@@ -106,6 +106,3 @@ A: Yes! Simply add them to the `tiers` section in `config.yml` (e.g. `elite: 360
 
 **Q: Does it work with specific claim plugins?**
 A: Players cannot attack mobs in regions where they do not have damage permissions (handled globally by standard bukkit damage event checks).
-
-**Q: Are the animations really "vanilla-like"?**
-A: Yes. Because Simple AutoFarm utilizes `setVelocity()` and native client rotation mechanics, the entities actually perform a smooth running animation and rotate seamlessly towards their target instead of teleporting abruptly.
